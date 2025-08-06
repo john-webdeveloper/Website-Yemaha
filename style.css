@@ -1,0 +1,246 @@
+.main-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 15px 50px;
+}
+
+.head-icon {
+    height: 25px;
+    width: 25px;
+}
+
+.head-list-icons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.head_right {
+    display: flex;
+    gap: 20px;
+}
+
+.head-list-icons a {
+    text-decoration: none;
+}
+
+main {
+    padding: 0px 40px;
+}
+
+.inside h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: blue;
+    color: aliceblue;
+}
+
+.colors-box {
+    display: flex;
+    gap: 10px;
+}
+
+.colors {
+    width: 20px;
+    height: 20px;
+    display: flex;
+    border-radius: 10px;
+}
+
+.red {
+    background-color: red;
+}
+
+.colors {
+    width: 20px;
+    height: 20px;
+}
+
+.green {
+    background-color: green;
+}
+
+.color-box {
+    display: flex;
+    gap: 10px;
+}
+
+.color{
+    width: 20px;
+    height: 20px;
+    border-radius: 10px;
+}
+
+.black{
+    background-color: black;
+}
+.color {
+    width: 20px;
+    height: 20px;
+}
+
+.blue {
+    background-color: blue;
+}
+
+.effect-area {
+    display: flex;
+    gap: 10px;
+}
+
+.effect {
+    width: 20px;
+    height: 20px;
+    border-radius: 10px;
+}
+
+.pink {
+    background-color: pink;
+}
+
+.effect {
+    width: 20px;
+    height: 20px;
+}
+
+.vilot {
+    background-color: violet;
+}
+
+.vision-control {
+    display: flex;
+    gap: 20px;
+}
+
+.vision {
+    width: 20px;
+    height: 20px;
+    border-radius: 50px;
+}
+
+.red {
+    background-color: aquamarine;
+}
+
+.vision {
+    width: 20px;
+    height: 20px;
+}
+
+.blue {
+    background-color: cadetblue;
+}
+
+.bike-show {
+    /* border: 2px solid goldenrod; */
+   
+}
+
+.scooty {
+    display: flex;
+    gap: 30px;
+    
+}
+
+.latest {
+    display: flex;
+    gap: 10px;
+}
+
+.last {
+    width: 20px;
+    height: 20px;
+    border-radius: 20px;
+}
+
+.blue {
+    background-color: darkgray;
+}
+
+.last {
+    width: 20px;
+    height: 20px;
+}
+
+.pink {
+    background-color: rgb(10, 151, 10);
+}
+
+.products {
+    width: 350px;
+    height: 350px;
+}
+
+.content {
+    display: flex;
+    justify-content: center;
+}
+
+.content h1 a {
+    text-decoration: none;
+    color: white;
+    font-size: x-large;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.with {
+    display: flex;
+    justify-content: space-around;
+    padding: 10px 10px;
+}
+
+.part-1 {
+    padding: 0px 0px;
+}
+
+.part-1 p a {
+    text-decoration: none;
+}
+
+.part-2 {
+    padding: 0px 20px;
+}
+
+.part-2 ul {
+    align-items: center;
+    padding: 0px 0px;
+    list-style-type: none;
+}
+
+.part-3 {
+    padding: 0px 0px;
+}
+
+.part-3 ul {
+    align-items: center;
+    padding: 0px 0px;
+    list-style-type: none;
+}
+
+.part-4 {
+    padding: 0px 0px;
+}
+
+.part-4a{
+    padding: 7px 7px;
+    border: 3px solid gray;
+    text-decoration: none;
+    background-color: gainsboro;
+    color: black;
+}
+
+.part-5 {
+    padding: 10px 50px;
+}
+
+.inside {
+    background-color: rgb(29, 29, 136);
+    opacity: 0px;
+    color: white;
+}
+@media screen and (min-width:376px) {
+
+}
